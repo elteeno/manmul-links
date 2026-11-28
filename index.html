@@ -1,0 +1,27 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>만물상회 · 구매 링크</title><meta name="robots" content="noindex">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f3f5;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;color:#1d1d1f;-webkit-text-size-adjust:100%}
+.wrap{max-width:480px;margin:0 auto;padding:20px 14px 40px}
+header{text-align:center;padding:18px 0 14px}
+header{padding:0 0 12px}
+header img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+header p{font-size:14px;color:#6b6b70;margin-top:10px}
+.ad{font-size:12px;color:#8a8a8f;background:#fff;border-radius:10px;padding:8px 12px;margin:0 0 14px;line-height:1.5;text-align:center;word-break:keep-all}
+.find{display:flex;gap:8px;margin-bottom:14px}
+.find input{flex:1;font-size:16px;padding:11px 14px;border:1px solid #dcdce0;border-radius:12px;background:#fff}
+a.card{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:12px;margin-bottom:12px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+a.card:active{transform:scale(.98)}
+.card img{width:72px;height:72px;border-radius:12px;object-fit:contain;flex:none;background:#fff;border:1px solid #eee}
+.card .t{flex:1;font-size:17px;font-weight:700;line-height:1.35;word-break:keep-all}
+.card .go{flex:none;color:#b0b0b5;font-size:22px;padding-right:4px}
+.empty{text-align:center;color:#8a8a8f;padding:40px 0}
+footer{text-align:center;font-size:11px;color:#a0a0a5;margin-top:20px}</style></head><body><div class="wrap">
+<header><img src="banner.webp?v=56150" alt="만물상회" width="960" height="230"><p>영상 속 상품 구매 링크 모음</p></header>
+<p class="ad">[광고] 토스쇼핑 쉐어링크 활동으로, 링크 구매 시 수수료를 지급받습니다.</p>
+<div class="find"><input id="q" inputmode="search" placeholder="영상 속 번호나 상품명으로 찾기"></div>
+<p class="empty">곧 상품이 올라옵니다.</p>
+<footer>가격·재고는 구매 페이지에서 꼭 확인하세요.</footer>
+</div><script>const q=document.getElementById('q');q&&q.addEventListener('input',()=>{const v=q.value.trim();
+document.querySelectorAll('a.card').forEach(c=>{c.style.display=!v||c.dataset.no===v||c.dataset.name.includes(v)?'flex':'none'})});</script></body></html>
